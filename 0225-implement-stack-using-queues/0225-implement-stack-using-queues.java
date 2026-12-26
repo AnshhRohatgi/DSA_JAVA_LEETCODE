@@ -23,13 +23,13 @@ class MyStack {
         q2 = temp;
     }
 
-    int pop(){
+    public int pop(){
         return q1.poll();
     }
-    int top(){
+    public int top(){
         return q1.peek();
     }
-    Boolean empty(){
+    public Boolean empty(){
         return q1.isEmpty();
     }
 }
